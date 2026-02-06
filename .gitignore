@@ -1,0 +1,15 @@
+# Skompilowane pliki
+*.exe
+*.dll
+*.obj
+*.o
+
+# Foldery Visual Studio i VS Code
+.vs/
+.vscode/
+x64/
+Debug/
+Release/
+*.user
+*.aps
+*.suo
