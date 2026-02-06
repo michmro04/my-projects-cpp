@@ -6,7 +6,7 @@ bool Ship::isSunk(){
 }
 
 void Ship::setLength(int length){
-    length = length;
+    this->length = length;
 }
 
 int Ship::getLength(){

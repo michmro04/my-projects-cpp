@@ -62,7 +62,7 @@ int main(){
 
             Board::TileState result = computerBoard.shoot(r,c);
             if(result==Board::TileState::HIT){
-                cout<<">>> HIT! You heve one more shoot! <<<"<<endl;
+                cout<<">>> HIT! You heve one more shot! <<<"<<endl;
 
                 if(computerBoard.isWin()){
                     cout<<"You win!! Congratulations!" << endl;
@@ -72,18 +72,18 @@ int main(){
                 cout<<">>> MISS! <<<"<<endl;
                 playerTurn = false; //changing the player
             } else {
-                cout<<"You've already shooted here!"<<endl;
+                cout<<"You've already shot here!"<<endl;
                 playerTurn = false;
             }
         } else {    //computer's turn
             cout<<"Computers's turn..."<<endl;
-            Sleep(3);
+            Sleep(3000);
             
             int r = rand()%10;
             int c = rand()%10;
 
             char colChar = 'A' + c;
-            cout<<"Computer shooted in " << colChar << r+1 <<endl;
+            cout<<"Computer shot at " << colChar << r+1 <<endl;
             
             Board::TileState result = playerBoard.shoot(r,c);
 
@@ -98,7 +98,7 @@ int main(){
                 cout<<"Computer missed his shoot!"<<endl;
                 playerTurn = true;
             } else {
-                cout<<"Computer shooted in the same place."<<endl;
+                cout<<"Compute shot in the same place."<<endl;
                 playerTurn = true;
             }
         }
